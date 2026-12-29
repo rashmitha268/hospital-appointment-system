@@ -1,0 +1,16 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: 'Times New Roman', Times, serif;
+    min-height: 100vh;
+}
+.container {
+    width: 35vw;
+    max-width: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+    text-align: center;
+    color: white;
+    background-color: rgb(6, 75, 6);
+    border-radius: 10px;
+    box-shadow: 0 0 10px fuchsia;
+}
